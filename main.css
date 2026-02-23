@@ -1,0 +1,20 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.container {
+    text-align: center;
+}
+.amount {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background-color: rgb(206, 25, 25);
+    display: flex;
+    
+}
